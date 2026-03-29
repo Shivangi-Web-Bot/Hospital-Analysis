@@ -1,0 +1,985 @@
+Patient_ID,Age,Gender,Disease,Treatment,Cost,Length_of_Stay,Readmission,Outcome,Satisfaction,Amount
+1,45,Female,Heart Disease,Angioplasty,15000,5,No,Recovered,4,75000
+2,60,Male,Diabetes,Insulin Therapy,2000,3,Yes,Stable,3,6000
+3,32,Female,Fractured Arm,X-Ray and Splint,500,1,No,Recovered,5,500
+4,75,Male,Stroke,CT Scan and Medication,10000,7,Yes,Stable,2,70000
+5,50,Female,Cancer,Surgery and Chemotherapy,25000,10,No,Recovered,4,250000
+6,68,Male,Hypertension,Medication and Counseling,1000,2,No,Stable,4,2000
+7,55,Female,Appendicitis,Appendectomy,8000,4,No,Recovered,3,32000
+8,40,Male,Fractured Leg,Cast and Physical Therapy,3000,6,No,Recovered,4,18000
+9,70,Female,Heart Attack,Cardiac Catheterization,18000,8,Yes,Stable,2,144000
+10,25,Male,Allergic Reaction,Epinephrine Injection,100,1,No,Recovered,5,100
+11,48,Female,Respiratory Infection,Antibiotics and Rest,800,2,No,Stable,4,1600
+12,65,Male,Prostate Cancer,Radiation Therapy,20000,9,No,Recovered,3,180000
+13,30,Female,Childbirth,Delivery and Postnatal Care,12000,3,No,Recovered,4,36000
+14,52,Male,Kidney Stones,Lithotripsy,6000,4,No,Recovered,3,24000
+15,58,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,5,No,Stable,4,20000
+16,55,Female,Heart Disease,Angioplasty,15000,6,Yes,Recovered,3,90000
+17,62,Male,Diabetes,Insulin Therapy,2000,4,No,Stable,4,8000
+18,35,Female,Fractured Arm,X-Ray and Splint,500,2,Yes,Recovered,5,1000
+19,78,Male,Stroke,CT Scan and Medication,10000,8,No,Stable,2,80000
+20,53,Female,Cancer,Surgery and Chemotherapy,25000,11,Yes,Recovered,4,275000
+21,72,Male,Hypertension,Medication and Counseling,1000,3,No,Stable,4,3000
+22,60,Female,Appendicitis,Appendectomy,8000,5,Yes,Recovered,3,40000
+23,45,Male,Fractured Leg,Cast and Physical Therapy,3000,7,No,Recovered,4,21000
+24,75,Female,Heart Attack,Cardiac Catheterization,18000,9,Yes,Stable,2,162000
+25,28,Male,Allergic Reaction,Epinephrine Injection,100,2,No,Recovered,5,200
+26,52,Female,Respiratory Infection,Antibiotics and Rest,800,3,No,Stable,4,2400
+27,67,Male,Prostate Cancer,Radiation Therapy,20000,10,No,Recovered,3,200000
+28,35,Female,Childbirth,Delivery and Postnatal Care,12000,4,No,Recovered,4,48000
+29,50,Male,Kidney Stones,Lithotripsy,6000,5,No,Recovered,3,30000
+30,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,6,No,Stable,4,24000
+31,48,Female,Heart Disease,Angioplasty,15000,7,Yes,Recovered,4,105000
+32,65,Male,Diabetes,Insulin Therapy,2000,5,No,Stable,3,10000
+33,30,Female,Fractured Arm,X-Ray and Splint,500,3,No,Recovered,5,1500
+34,70,Male,Stroke,CT Scan and Medication,10000,9,Yes,Stable,2,90000
+35,55,Female,Cancer,Surgery and Chemotherapy,25000,12,No,Recovered,4,300000
+36,68,Male,Hypertension,Medication and Counseling,1000,4,No,Stable,4,4000
+37,45,Female,Appendicitis,Appendectomy,8000,6,No,Recovered,3,48000
+38,40,Male,Fractured Leg,Cast and Physical Therapy,3000,8,No,Recovered,4,24000
+39,78,Female,Heart Attack,Cardiac Catheterization,18000,10,Yes,Stable,2,180000
+40,25,Male,Allergic Reaction,Epinephrine Injection,100,3,No,Recovered,5,300
+41,52,Female,Respiratory Infection,Antibiotics and Rest,800,4,No,Stable,4,3200
+42,58,Male,Prostate Cancer,Radiation Therapy,20000,11,No,Recovered,3,220000
+43,32,Female,Childbirth,Delivery and Postnatal Care,12000,5,No,Recovered,4,60000
+44,55,Male,Kidney Stones,Lithotripsy,6000,6,No,Recovered,3,36000
+45,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,7,No,Stable,4,28000
+46,55,Female,Heart Disease,Angioplasty,15000,8,Yes,Recovered,3,120000
+47,62,Male,Diabetes,Insulin Therapy,2000,6,No,Stable,4,12000
+48,35,Female,Fractured Arm,X-Ray and Splint,500,4,Yes,Recovered,5,2000
+49,78,Male,Stroke,CT Scan and Medication,10000,10,No,Stable,2,100000
+50,53,Female,Cancer,Surgery and Chemotherapy,25000,13,Yes,Recovered,4,325000
+51,72,Male,Hypertension,Medication and Counseling,1000,5,No,Stable,4,5000
+52,60,Female,Appendicitis,Appendectomy,8000,7,Yes,Recovered,3,56000
+53,45,Male,Fractured Leg,Cast and Physical Therapy,3000,9,No,Recovered,4,27000
+54,75,Female,Heart Attack,Cardiac Catheterization,18000,11,Yes,Stable,2,198000
+55,28,Male,Allergic Reaction,Epinephrine Injection,100,4,No,Recovered,5,400
+56,52,Female,Respiratory Infection,Antibiotics and Rest,800,5,No,Stable,4,4000
+57,67,Male,Prostate Cancer,Radiation Therapy,20000,12,No,Recovered,3,240000
+58,35,Female,Childbirth,Delivery and Postnatal Care,12000,6,No,Recovered,4,72000
+59,50,Male,Kidney Stones,Lithotripsy,6000,7,No,Recovered,3,42000
+61,48,Female,Heart Disease,Angioplasty,15000,9,Yes,Recovered,4,135000
+62,65,Male,Diabetes,Insulin Therapy,2000,7,No,Stable,3,14000
+63,30,Female,Fractured Arm,X-Ray and Splint,500,5,No,Recovered,5,2500
+64,70,Male,Stroke,CT Scan and Medication,10000,11,Yes,Stable,2,110000
+65,55,Female,Cancer,Surgery and Chemotherapy,25000,14,No,Recovered,4,350000
+66,68,Male,Hypertension,Medication and Counseling,1000,6,No,Stable,4,6000
+67,45,Female,Appendicitis,Appendectomy,8000,8,No,Recovered,3,64000
+68,40,Male,Fractured Leg,Cast and Physical Therapy,3000,10,No,Recovered,4,30000
+69,78,Female,Heart Attack,Cardiac Catheterization,18000,12,Yes,Stable,2,216000
+70,25,Male,Allergic Reaction,Epinephrine Injection,100,5,No,Recovered,5,500
+71,52,Female,Respiratory Infection,Antibiotics and Rest,800,6,No,Stable,4,4800
+72,58,Male,Prostate Cancer,Radiation Therapy,20000,13,No,Recovered,3,260000
+73,32,Female,Childbirth,Delivery and Postnatal Care,12000,7,No,Recovered,4,84000
+74,55,Male,Kidney Stones,Lithotripsy,6000,8,No,Recovered,3,48000
+75,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,9,No,Stable,4,36000
+76,55,Female,Heart Disease,Angioplasty,15000,10,Yes,Recovered,3,150000
+77,62,Male,Diabetes,Insulin Therapy,2000,8,No,Stable,4,16000
+78,35,Female,Fractured Arm,X-Ray and Splint,500,6,Yes,Recovered,5,3000
+79,78,Male,Stroke,CT Scan and Medication,10000,12,No,Stable,2,120000
+80,53,Female,Cancer,Surgery and Chemotherapy,25000,15,Yes,Recovered,4,375000
+81,72,Male,Hypertension,Medication and Counseling,1000,7,No,Stable,4,7000
+82,60,Female,Appendicitis,Appendectomy,8000,9,Yes,Recovered,3,72000
+83,45,Male,Fractured Leg,Cast and Physical Therapy,3000,11,No,Recovered,4,33000
+84,75,Female,Heart Attack,Cardiac Catheterization,18000,13,Yes,Stable,2,234000
+85,28,Male,Allergic Reaction,Epinephrine Injection,100,6,No,Recovered,5,600
+86,52,Female,Respiratory Infection,Antibiotics and Rest,800,7,No,Stable,4,5600
+87,67,Male,Prostate Cancer,Radiation Therapy,20000,14,No,Recovered,3,280000
+88,35,Female,Childbirth,Delivery and Postnatal Care,12000,8,No,Recovered,4,96000
+89,50,Male,Kidney Stones,Lithotripsy,6000,9,No,Recovered,3,54000
+90,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,10,No,Stable,4,40000
+91,48,Female,Heart Disease,Angioplasty,15000,11,Yes,Recovered,4,165000
+92,65,Male,Diabetes,Insulin Therapy,2000,9,No,Stable,3,18000
+93,30,Female,Fractured Arm,X-Ray and Splint,500,7,No,Recovered,5,3500
+94,70,Male,Stroke,CT Scan and Medication,10000,13,Yes,Stable,2,130000
+95,55,Female,Cancer,Surgery and Chemotherapy,25000,16,No,Recovered,4,400000
+96,68,Male,Hypertension,Medication and Counseling,1000,8,No,Stable,4,8000
+97,45,Female,Appendicitis,Appendectomy,8000,10,No,Recovered,3,80000
+98,40,Male,Fractured Leg,Cast and Physical Therapy,3000,12,No,Recovered,4,36000
+99,78,Female,Heart Attack,Cardiac Catheterization,18000,14,Yes,Stable,2,252000
+100,25,Male,Allergic Reaction,Epinephrine Injection,100,7,No,Recovered,5,700
+101,52,Female,Respiratory Infection,Antibiotics and Rest,800,8,No,Stable,4,6400
+102,58,Male,Prostate Cancer,Radiation Therapy,20000,15,No,Recovered,3,300000
+103,32,Female,Childbirth,Delivery and Postnatal Care,12000,9,No,Recovered,4,108000
+104,55,Male,Kidney Stones,Lithotripsy,6000,10,No,Recovered,3,60000
+105,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,11,No,Stable,4,44000
+106,55,Female,Heart Disease,Angioplasty,15000,12,Yes,Recovered,3,180000
+107,62,Male,Diabetes,Insulin Therapy,2000,10,No,Stable,4,20000
+108,35,Female,Fractured Arm,X-Ray and Splint,500,8,Yes,Recovered,5,4000
+109,78,Male,Stroke,CT Scan and Medication,10000,14,No,Stable,2,140000
+110,53,Female,Cancer,Surgery and Chemotherapy,25000,17,Yes,Recovered,4,425000
+111,72,Male,Hypertension,Medication and Counseling,1000,9,No,Stable,4,9000
+112,60,Female,Appendicitis,Appendectomy,8000,11,Yes,Recovered,3,88000
+113,45,Male,Fractured Leg,Cast and Physical Therapy,3000,13,No,Recovered,4,39000
+114,75,Female,Heart Attack,Cardiac Catheterization,18000,15,Yes,Stable,2,270000
+115,28,Male,Allergic Reaction,Epinephrine Injection,100,8,No,Recovered,5,800
+116,52,Female,Respiratory Infection,Antibiotics and Rest,800,9,No,Stable,4,7200
+117,67,Male,Prostate Cancer,Radiation Therapy,20000,16,No,Recovered,3,320000
+118,35,Female,Childbirth,Delivery and Postnatal Care,12000,10,No,Recovered,4,120000
+119,50,Male,Kidney Stones,Lithotripsy,6000,11,No,Recovered,3,66000
+120,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,12,No,Stable,4,48000
+122,65,Male,Diabetes,Insulin Therapy,2000,11,No,Stable,3,22000
+123,30,Female,Fractured Arm,X-Ray and Splint,500,9,No,Recovered,5,4500
+124,70,Male,Stroke,CT Scan and Medication,10000,15,Yes,Stable,2,150000
+125,55,Female,Cancer,Surgery and Chemotherapy,25000,18,No,Recovered,4,450000
+126,68,Male,Hypertension,Medication and Counseling,1000,10,No,Stable,4,10000
+127,45,Female,Appendicitis,Appendectomy,8000,12,No,Recovered,3,96000
+128,40,Male,Fractured Leg,Cast and Physical Therapy,3000,14,No,Recovered,4,42000
+129,78,Female,Heart Attack,Cardiac Catheterization,18000,16,Yes,Stable,2,288000
+130,25,Male,Allergic Reaction,Epinephrine Injection,100,9,No,Recovered,5,900
+131,52,Female,Respiratory Infection,Antibiotics and Rest,800,10,No,Stable,4,8000
+132,58,Male,Prostate Cancer,Radiation Therapy,20000,17,No,Recovered,3,340000
+133,32,Female,Childbirth,Delivery and Postnatal Care,12000,11,No,Recovered,4,132000
+134,55,Male,Kidney Stones,Lithotripsy,6000,12,No,Recovered,3,72000
+135,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,13,No,Stable,4,52000
+136,55,Female,Heart Disease,Angioplasty,15000,14,Yes,Recovered,3,210000
+137,62,Male,Diabetes,Insulin Therapy,2000,12,No,Stable,4,24000
+138,35,Female,Fractured Arm,X-Ray and Splint,500,10,Yes,Recovered,5,5000
+139,78,Male,Stroke,CT Scan and Medication,10000,16,No,Stable,2,160000
+140,53,Female,Cancer,Surgery and Chemotherapy,25000,19,Yes,Recovered,4,475000
+141,72,Male,Hypertension,Medication and Counseling,1000,11,No,Stable,4,11000
+142,60,Female,Appendicitis,Appendectomy,8000,13,Yes,Recovered,3,104000
+143,45,Male,Fractured Leg,Cast and Physical Therapy,3000,15,No,Recovered,4,45000
+144,75,Female,Heart Attack,Cardiac Catheterization,18000,17,Yes,Stable,2,306000
+145,28,Male,Allergic Reaction,Epinephrine Injection,100,10,No,Recovered,5,1000
+146,52,Female,Respiratory Infection,Antibiotics and Rest,800,11,No,Stable,4,8800
+147,67,Male,Prostate Cancer,Radiation Therapy,20000,18,No,Recovered,3,360000
+148,35,Female,Childbirth,Delivery and Postnatal Care,12000,12,No,Recovered,4,144000
+149,50,Male,Kidney Stones,Lithotripsy,6000,13,No,Recovered,3,78000
+150,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,14,No,Stable,4,56000
+151,48,Female,Heart Disease,Angioplasty,15000,15,Yes,Recovered,4,225000
+152,65,Male,Diabetes,Insulin Therapy,2000,13,No,Stable,3,26000
+153,30,Female,Fractured Arm,X-Ray and Splint,500,11,No,Recovered,5,5500
+154,70,Male,Stroke,CT Scan and Medication,10000,17,Yes,Stable,2,170000
+155,55,Female,Cancer,Surgery and Chemotherapy,25000,20,No,Recovered,4,500000
+156,68,Male,Hypertension,Medication and Counseling,1000,12,No,Stable,4,12000
+157,45,Female,Appendicitis,Appendectomy,8000,14,No,Recovered,3,112000
+158,40,Male,Fractured Leg,Cast and Physical Therapy,3000,16,No,Recovered,4,48000
+159,78,Female,Heart Attack,Cardiac Catheterization,18000,18,Yes,Stable,2,324000
+160,25,Male,Allergic Reaction,Epinephrine Injection,100,11,No,Recovered,5,1100
+161,52,Female,Respiratory Infection,Antibiotics and Rest,800,12,No,Stable,4,9600
+162,58,Male,Prostate Cancer,Radiation Therapy,20000,19,No,Recovered,3,380000
+163,32,Female,Childbirth,Delivery and Postnatal Care,12000,13,No,Recovered,4,156000
+164,55,Male,Kidney Stones,Lithotripsy,6000,14,No,Recovered,3,84000
+165,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,15,No,Stable,4,60000
+166,55,Female,Heart Disease,Angioplasty,15000,16,Yes,Recovered,3,240000
+167,62,Male,Diabetes,Insulin Therapy,2000,14,No,Stable,4,28000
+168,35,Female,Fractured Arm,X-Ray and Splint,500,12,Yes,Recovered,5,6000
+169,78,Male,Stroke,CT Scan and Medication,10000,18,No,Stable,2,180000
+170,53,Female,Cancer,Surgery and Chemotherapy,25000,21,Yes,Recovered,4,525000
+171,72,Male,Hypertension,Medication and Counseling,1000,13,No,Stable,4,13000
+172,60,Female,Appendicitis,Appendectomy,8000,15,Yes,Recovered,3,120000
+173,45,Male,Fractured Leg,Cast and Physical Therapy,3000,17,No,Recovered,4,51000
+174,75,Female,Heart Attack,Cardiac Catheterization,18000,19,Yes,Stable,2,342000
+175,28,Male,Allergic Reaction,Epinephrine Injection,100,12,No,Recovered,5,1200
+176,52,Female,Respiratory Infection,Antibiotics and Rest,800,13,No,Stable,4,10400
+177,67,Male,Prostate Cancer,Radiation Therapy,20000,20,No,Recovered,3,400000
+178,35,Female,Childbirth,Delivery and Postnatal Care,12000,14,No,Recovered,4,168000
+179,50,Male,Kidney Stones,Lithotripsy,6000,15,No,Recovered,3,90000
+180,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,16,No,Stable,4,64000
+181,48,Female,Heart Disease,Angioplasty,15000,17,Yes,Recovered,4,255000
+183,30,Female,Fractured Arm,X-Ray and Splint,500,13,No,Recovered,5,6500
+184,70,Male,Stroke,CT Scan and Medication,10000,19,Yes,Stable,2,190000
+185,55,Female,Cancer,Surgery and Chemotherapy,25000,22,No,Recovered,4,550000
+186,68,Male,Hypertension,Medication and Counseling,1000,14,No,Stable,4,14000
+187,45,Female,Appendicitis,Appendectomy,8000,16,No,Recovered,3,128000
+188,40,Male,Fractured Leg,Cast and Physical Therapy,3000,18,No,Recovered,4,54000
+189,78,Female,Heart Attack,Cardiac Catheterization,18000,20,Yes,Stable,2,360000
+190,25,Male,Allergic Reaction,Epinephrine Injection,100,13,No,Recovered,5,1300
+191,52,Female,Respiratory Infection,Antibiotics and Rest,800,14,No,Stable,4,11200
+192,58,Male,Prostate Cancer,Radiation Therapy,20000,21,No,Recovered,3,420000
+193,32,Female,Childbirth,Delivery and Postnatal Care,12000,15,No,Recovered,4,180000
+194,55,Male,Kidney Stones,Lithotripsy,6000,16,No,Recovered,3,96000
+195,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,17,No,Stable,4,68000
+196,55,Female,Heart Disease,Angioplasty,15000,18,Yes,Recovered,3,270000
+197,62,Male,Diabetes,Insulin Therapy,2000,16,No,Stable,4,32000
+198,35,Female,Fractured Arm,X-Ray and Splint,500,14,Yes,Recovered,5,7000
+199,78,Male,Stroke,CT Scan and Medication,10000,20,No,Stable,2,200000
+200,53,Female,Cancer,Surgery and Chemotherapy,25000,23,Yes,Recovered,4,575000
+201,72,Male,Hypertension,Medication and Counseling,1000,15,No,Stable,4,15000
+202,60,Female,Appendicitis,Appendectomy,8000,17,Yes,Recovered,3,136000
+203,45,Male,Fractured Leg,Cast and Physical Therapy,3000,19,No,Recovered,4,57000
+204,75,Female,Heart Attack,Cardiac Catheterization,18000,21,Yes,Stable,2,378000
+205,28,Male,Allergic Reaction,Epinephrine Injection,100,14,No,Recovered,5,1400
+206,52,Female,Respiratory Infection,Antibiotics and Rest,800,15,No,Stable,4,12000
+207,67,Male,Prostate Cancer,Radiation Therapy,20000,22,No,Recovered,3,440000
+208,35,Female,Childbirth,Delivery and Postnatal Care,12000,16,No,Recovered,4,192000
+209,50,Male,Kidney Stones,Lithotripsy,6000,17,No,Recovered,3,102000
+210,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,18,No,Stable,4,72000
+211,48,Female,Heart Disease,Angioplasty,15000,19,Yes,Recovered,4,285000
+212,65,Male,Diabetes,Insulin Therapy,2000,17,No,Stable,3,34000
+213,30,Female,Fractured Arm,X-Ray and Splint,500,15,No,Recovered,5,7500
+214,70,Male,Stroke,CT Scan and Medication,10000,21,Yes,Stable,2,210000
+215,55,Female,Cancer,Surgery and Chemotherapy,25000,24,No,Recovered,4,600000
+216,68,Male,Hypertension,Medication and Counseling,1000,16,No,Stable,4,16000
+217,45,Female,Appendicitis,Appendectomy,8000,18,No,Recovered,3,144000
+218,40,Male,Fractured Leg,Cast and Physical Therapy,3000,20,No,Recovered,4,60000
+219,78,Female,Heart Attack,Cardiac Catheterization,18000,22,Yes,Stable,2,396000
+220,25,Male,Allergic Reaction,Epinephrine Injection,100,15,No,Recovered,5,1500
+221,52,Female,Respiratory Infection,Antibiotics and Rest,800,16,No,Stable,4,12800
+222,58,Male,Prostate Cancer,Radiation Therapy,20000,23,No,Recovered,3,460000
+223,32,Female,Childbirth,Delivery and Postnatal Care,12000,17,No,Recovered,4,204000
+224,55,Male,Kidney Stones,Lithotripsy,6000,18,No,Recovered,3,108000
+225,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,19,No,Stable,4,76000
+226,55,Female,Heart Disease,Angioplasty,15000,20,Yes,Recovered,3,300000
+227,62,Male,Diabetes,Insulin Therapy,2000,18,No,Stable,4,36000
+228,35,Female,Fractured Arm,X-Ray and Splint,500,16,Yes,Recovered,5,8000
+229,78,Male,Stroke,CT Scan and Medication,10000,22,No,Stable,2,220000
+230,53,Female,Cancer,Surgery and Chemotherapy,25000,25,Yes,Recovered,4,625000
+231,72,Male,Hypertension,Medication and Counseling,1000,17,No,Stable,4,17000
+232,60,Female,Appendicitis,Appendectomy,8000,19,Yes,Recovered,3,152000
+233,45,Male,Fractured Leg,Cast and Physical Therapy,3000,21,No,Recovered,4,63000
+234,75,Female,Heart Attack,Cardiac Catheterization,18000,23,Yes,Stable,2,414000
+235,28,Male,Allergic Reaction,Epinephrine Injection,100,16,No,Recovered,5,1600
+236,52,Female,Respiratory Infection,Antibiotics and Rest,800,17,No,Stable,4,13600
+237,67,Male,Prostate Cancer,Radiation Therapy,20000,24,No,Recovered,3,480000
+238,35,Female,Childbirth,Delivery and Postnatal Care,12000,18,No,Recovered,4,216000
+239,50,Male,Kidney Stones,Lithotripsy,6000,19,No,Recovered,3,114000
+240,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,20,No,Stable,4,80000
+241,48,Female,Heart Disease,Angioplasty,15000,21,Yes,Recovered,4,315000
+242,65,Male,Diabetes,Insulin Therapy,2000,19,No,Stable,3,38000
+244,70,Male,Stroke,CT Scan and Medication,10000,23,Yes,Stable,2,230000
+245,55,Female,Cancer,Surgery and Chemotherapy,25000,26,No,Recovered,4,650000
+246,68,Male,Hypertension,Medication and Counseling,1000,18,No,Stable,4,18000
+247,45,Female,Appendicitis,Appendectomy,8000,20,No,Recovered,3,160000
+248,40,Male,Fractured Leg,Cast and Physical Therapy,3000,22,No,Recovered,4,66000
+249,78,Female,Heart Attack,Cardiac Catheterization,18000,24,Yes,Stable,2,432000
+250,25,Male,Allergic Reaction,Epinephrine Injection,100,17,No,Recovered,5,1700
+251,52,Female,Respiratory Infection,Antibiotics and Rest,800,18,No,Stable,4,14400
+252,58,Male,Prostate Cancer,Radiation Therapy,20000,25,No,Recovered,3,500000
+253,32,Female,Childbirth,Delivery and Postnatal Care,12000,19,No,Recovered,4,228000
+254,55,Male,Kidney Stones,Lithotripsy,6000,20,No,Recovered,3,120000
+255,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,21,No,Stable,4,84000
+256,55,Female,Heart Disease,Angioplasty,15000,22,Yes,Recovered,3,330000
+257,62,Male,Diabetes,Insulin Therapy,2000,20,No,Stable,4,40000
+258,35,Female,Fractured Arm,X-Ray and Splint,500,18,Yes,Recovered,5,9000
+259,78,Male,Stroke,CT Scan and Medication,10000,24,No,Stable,2,240000
+260,53,Female,Cancer,Surgery and Chemotherapy,25000,27,Yes,Recovered,4,675000
+261,72,Male,Hypertension,Medication and Counseling,1000,19,No,Stable,4,19000
+262,60,Female,Appendicitis,Appendectomy,8000,21,Yes,Recovered,3,168000
+263,45,Male,Fractured Leg,Cast and Physical Therapy,3000,23,No,Recovered,4,69000
+264,75,Female,Heart Attack,Cardiac Catheterization,18000,25,Yes,Stable,2,450000
+265,28,Male,Allergic Reaction,Epinephrine Injection,100,18,No,Recovered,5,1800
+266,52,Female,Respiratory Infection,Antibiotics and Rest,800,19,No,Stable,4,15200
+267,67,Male,Prostate Cancer,Radiation Therapy,20000,26,No,Recovered,3,520000
+268,35,Female,Childbirth,Delivery and Postnatal Care,12000,20,No,Recovered,4,240000
+269,50,Male,Kidney Stones,Lithotripsy,6000,21,No,Recovered,3,126000
+270,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,22,No,Stable,4,88000
+271,48,Female,Heart Disease,Angioplasty,15000,23,Yes,Recovered,4,345000
+272,65,Male,Diabetes,Insulin Therapy,2000,21,No,Stable,3,42000
+273,30,Female,Fractured Arm,X-Ray and Splint,500,19,No,Recovered,5,9500
+274,70,Male,Stroke,CT Scan and Medication,10000,25,Yes,Stable,2,250000
+275,55,Female,Cancer,Surgery and Chemotherapy,25000,28,No,Recovered,4,700000
+276,68,Male,Hypertension,Medication and Counseling,1000,20,No,Stable,4,20000
+277,45,Female,Appendicitis,Appendectomy,8000,22,No,Recovered,3,176000
+278,40,Male,Fractured Leg,Cast and Physical Therapy,3000,24,No,Recovered,4,72000
+279,78,Female,Heart Attack,Cardiac Catheterization,18000,26,Yes,Stable,2,468000
+280,25,Male,Allergic Reaction,Epinephrine Injection,100,19,No,Recovered,5,1900
+281,52,Female,Respiratory Infection,Antibiotics and Rest,800,20,No,Stable,4,16000
+282,58,Male,Prostate Cancer,Radiation Therapy,20000,27,No,Recovered,3,540000
+283,32,Female,Childbirth,Delivery and Postnatal Care,12000,21,No,Recovered,4,252000
+284,55,Male,Kidney Stones,Lithotripsy,6000,22,No,Recovered,3,132000
+285,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,23,No,Stable,4,92000
+286,55,Female,Heart Disease,Angioplasty,15000,24,Yes,Recovered,3,360000
+287,62,Male,Diabetes,Insulin Therapy,2000,22,No,Stable,4,44000
+288,35,Female,Fractured Arm,X-Ray and Splint,500,20,Yes,Recovered,5,10000
+289,78,Male,Stroke,CT Scan and Medication,10000,26,No,Stable,2,260000
+290,53,Female,Cancer,Surgery and Chemotherapy,25000,29,Yes,Recovered,4,725000
+291,72,Male,Hypertension,Medication and Counseling,1000,21,No,Stable,4,21000
+292,60,Female,Appendicitis,Appendectomy,8000,23,Yes,Recovered,3,184000
+293,45,Male,Fractured Leg,Cast and Physical Therapy,3000,25,No,Recovered,4,75000
+294,75,Female,Heart Attack,Cardiac Catheterization,18000,27,Yes,Stable,2,486000
+296,52,Female,Respiratory Infection,Antibiotics and Rest,800,21,No,Stable,4,16800
+297,67,Male,Prostate Cancer,Radiation Therapy,20000,28,No,Recovered,3,560000
+298,35,Female,Childbirth,Delivery and Postnatal Care,12000,22,No,Recovered,4,264000
+299,50,Male,Kidney Stones,Lithotripsy,6000,23,No,Recovered,3,138000
+300,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,24,No,Stable,4,96000
+301,48,Female,Heart Disease,Angioplasty,15000,25,Yes,Recovered,4,375000
+302,65,Male,Diabetes,Insulin Therapy,2000,23,No,Stable,3,46000
+303,30,Female,Fractured Arm,X-Ray and Splint,500,21,No,Recovered,5,10500
+304,70,Male,Stroke,CT Scan and Medication,10000,27,Yes,Stable,2,270000
+305,55,Female,Cancer,Surgery and Chemotherapy,25000,30,No,Recovered,4,750000
+306,68,Male,Hypertension,Medication and Counseling,1000,22,No,Stable,4,22000
+307,45,Female,Appendicitis,Appendectomy,8000,24,No,Recovered,3,192000
+308,40,Male,Fractured Leg,Cast and Physical Therapy,3000,26,No,Recovered,4,78000
+309,78,Female,Heart Attack,Cardiac Catheterization,18000,28,Yes,Stable,2,504000
+310,25,Male,Allergic Reaction,Epinephrine Injection,100,21,No,Recovered,5,2100
+311,52,Female,Respiratory Infection,Antibiotics and Rest,800,22,No,Stable,4,17600
+312,58,Male,Prostate Cancer,Radiation Therapy,20000,29,No,Recovered,3,580000
+313,32,Female,Childbirth,Delivery and Postnatal Care,12000,23,No,Recovered,4,276000
+314,55,Male,Kidney Stones,Lithotripsy,6000,24,No,Recovered,3,144000
+315,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,25,No,Stable,4,100000
+316,55,Female,Heart Disease,Angioplasty,15000,26,Yes,Recovered,3,390000
+317,62,Male,Diabetes,Insulin Therapy,2000,24,No,Stable,4,48000
+318,35,Female,Fractured Arm,X-Ray and Splint,500,22,Yes,Recovered,5,11000
+319,78,Male,Stroke,CT Scan and Medication,10000,28,No,Stable,2,280000
+320,53,Female,Cancer,Surgery and Chemotherapy,25000,31,Yes,Recovered,4,775000
+321,72,Male,Hypertension,Medication and Counseling,1000,23,No,Stable,4,23000
+322,60,Female,Appendicitis,Appendectomy,8000,25,Yes,Recovered,3,200000
+323,45,Male,Fractured Leg,Cast and Physical Therapy,3000,27,No,Recovered,4,81000
+324,75,Female,Heart Attack,Cardiac Catheterization,18000,29,Yes,Stable,2,522000
+325,28,Male,Allergic Reaction,Epinephrine Injection,100,22,No,Recovered,5,2200
+326,52,Female,Respiratory Infection,Antibiotics and Rest,800,23,No,Stable,4,18400
+327,67,Male,Prostate Cancer,Radiation Therapy,20000,30,No,Recovered,3,600000
+328,35,Female,Childbirth,Delivery and Postnatal Care,12000,24,No,Recovered,4,288000
+329,50,Male,Kidney Stones,Lithotripsy,6000,25,No,Recovered,3,150000
+330,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,26,No,Stable,4,104000
+331,48,Female,Heart Disease,Angioplasty,15000,27,Yes,Recovered,4,405000
+332,65,Male,Diabetes,Insulin Therapy,2000,25,No,Stable,3,50000
+333,30,Female,Fractured Arm,X-Ray and Splint,500,23,No,Recovered,5,11500
+334,70,Male,Stroke,CT Scan and Medication,10000,29,Yes,Stable,2,290000
+335,55,Female,Cancer,Surgery and Chemotherapy,25000,32,No,Recovered,4,800000
+336,68,Male,Hypertension,Medication and Counseling,1000,24,No,Stable,4,24000
+337,45,Female,Appendicitis,Appendectomy,8000,26,No,Recovered,3,208000
+338,40,Male,Fractured Leg,Cast and Physical Therapy,3000,28,No,Recovered,4,84000
+339,78,Female,Heart Attack,Cardiac Catheterization,18000,30,Yes,Stable,2,540000
+340,25,Male,Allergic Reaction,Epinephrine Injection,100,23,No,Recovered,5,2300
+341,52,Female,Respiratory Infection,Antibiotics and Rest,800,24,No,Stable,4,19200
+342,58,Male,Prostate Cancer,Radiation Therapy,20000,31,No,Recovered,3,620000
+343,32,Female,Childbirth,Delivery and Postnatal Care,12000,25,No,Recovered,4,300000
+344,55,Male,Kidney Stones,Lithotripsy,6000,26,No,Recovered,3,156000
+345,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,27,No,Stable,4,108000
+346,55,Female,Heart Disease,Angioplasty,15000,28,Yes,Recovered,3,420000
+347,62,Male,Diabetes,Insulin Therapy,2000,26,No,Stable,4,52000
+348,35,Female,Fractured Arm,X-Ray and Splint,500,24,Yes,Recovered,5,12000
+349,78,Male,Stroke,CT Scan and Medication,10000,30,No,Stable,2,300000
+350,53,Female,Cancer,Surgery and Chemotherapy,25000,33,Yes,Recovered,4,825000
+351,72,Male,Hypertension,Medication and Counseling,1000,25,No,Stable,4,25000
+352,60,Female,Appendicitis,Appendectomy,8000,27,Yes,Recovered,3,216000
+353,45,Male,Fractured Leg,Cast and Physical Therapy,3000,29,No,Recovered,4,87000
+354,75,Female,Heart Attack,Cardiac Catheterization,18000,31,Yes,Stable,2,558000
+355,28,Male,Allergic Reaction,Epinephrine Injection,100,24,No,Recovered,5,2400
+357,67,Male,Prostate Cancer,Radiation Therapy,20000,32,No,Recovered,3,640000
+358,35,Female,Childbirth,Delivery and Postnatal Care,12000,26,No,Recovered,4,312000
+359,50,Male,Kidney Stones,Lithotripsy,6000,27,No,Recovered,3,162000
+360,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,28,No,Stable,4,112000
+361,48,Female,Heart Disease,Angioplasty,15000,29,Yes,Recovered,4,435000
+362,65,Male,Diabetes,Insulin Therapy,2000,27,No,Stable,3,54000
+363,30,Female,Fractured Arm,X-Ray and Splint,500,25,No,Recovered,5,12500
+364,70,Male,Stroke,CT Scan and Medication,10000,31,Yes,Stable,2,310000
+365,55,Female,Cancer,Surgery and Chemotherapy,25000,34,No,Recovered,4,850000
+366,68,Male,Hypertension,Medication and Counseling,1000,26,No,Stable,4,26000
+367,45,Female,Appendicitis,Appendectomy,8000,28,No,Recovered,3,224000
+368,40,Male,Fractured Leg,Cast and Physical Therapy,3000,30,No,Recovered,4,90000
+369,78,Female,Heart Attack,Cardiac Catheterization,18000,32,Yes,Stable,2,576000
+370,25,Male,Allergic Reaction,Epinephrine Injection,100,25,No,Recovered,5,2500
+371,52,Female,Respiratory Infection,Antibiotics and Rest,800,26,No,Stable,4,20800
+372,58,Male,Prostate Cancer,Radiation Therapy,20000,33,No,Recovered,3,660000
+373,32,Female,Childbirth,Delivery and Postnatal Care,12000,27,No,Recovered,4,324000
+374,55,Male,Kidney Stones,Lithotripsy,6000,28,No,Recovered,3,168000
+375,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,29,No,Stable,4,116000
+376,55,Female,Heart Disease,Angioplasty,15000,30,Yes,Recovered,3,450000
+377,62,Male,Diabetes,Insulin Therapy,2000,28,No,Stable,4,56000
+378,35,Female,Fractured Arm,X-Ray and Splint,500,26,Yes,Recovered,5,13000
+379,78,Male,Stroke,CT Scan and Medication,10000,33,No,Stable,2,330000
+380,53,Female,Cancer,Surgery and Chemotherapy,25000,35,Yes,Recovered,4,875000
+381,72,Male,Hypertension,Medication and Counseling,1000,27,No,Stable,4,27000
+382,60,Female,Appendicitis,Appendectomy,8000,29,Yes,Recovered,3,232000
+383,45,Male,Fractured Leg,Cast and Physical Therapy,3000,31,No,Recovered,4,93000
+384,75,Female,Heart Attack,Cardiac Catheterization,18000,33,Yes,Stable,2,594000
+385,28,Male,Allergic Reaction,Epinephrine Injection,100,26,No,Recovered,5,2600
+386,52,Female,Respiratory Infection,Antibiotics and Rest,800,27,No,Stable,4,21600
+387,67,Male,Prostate Cancer,Radiation Therapy,20000,34,No,Recovered,3,680000
+388,35,Female,Childbirth,Delivery and Postnatal Care,12000,28,No,Recovered,4,336000
+389,50,Male,Kidney Stones,Lithotripsy,6000,29,No,Recovered,3,174000
+390,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,30,No,Stable,4,120000
+391,48,Female,Heart Disease,Angioplasty,15000,31,Yes,Recovered,4,465000
+392,65,Male,Diabetes,Insulin Therapy,2000,29,No,Stable,3,58000
+393,30,Female,Fractured Arm,X-Ray and Splint,500,27,No,Recovered,5,13500
+394,70,Male,Stroke,CT Scan and Medication,10000,34,Yes,Stable,2,340000
+395,55,Female,Cancer,Surgery and Chemotherapy,25000,36,No,Recovered,4,900000
+396,68,Male,Hypertension,Medication and Counseling,1000,28,No,Stable,4,28000
+397,45,Female,Appendicitis,Appendectomy,8000,30,No,Recovered,3,240000
+398,40,Male,Fractured Leg,Cast and Physical Therapy,3000,32,No,Recovered,4,96000
+399,78,Female,Heart Attack,Cardiac Catheterization,18000,34,Yes,Stable,2,612000
+400,25,Male,Allergic Reaction,Epinephrine Injection,100,27,No,Recovered,5,2700
+401,52,Female,Respiratory Infection,Antibiotics and Rest,800,28,No,Stable,4,22400
+402,58,Male,Prostate Cancer,Radiation Therapy,20000,35,No,Recovered,3,700000
+403,32,Female,Childbirth,Delivery and Postnatal Care,12000,29,No,Recovered,4,348000
+404,55,Male,Kidney Stones,Lithotripsy,6000,30,No,Recovered,3,180000
+405,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,31,No,Stable,4,124000
+406,55,Female,Heart Disease,Angioplasty,15000,32,Yes,Recovered,3,480000
+407,62,Male,Diabetes,Insulin Therapy,2000,30,No,Stable,4,60000
+408,35,Female,Fractured Arm,X-Ray and Splint,500,28,Yes,Recovered,5,14000
+409,78,Male,Stroke,CT Scan and Medication,10000,35,No,Stable,2,350000
+410,53,Female,Cancer,Surgery and Chemotherapy,25000,37,Yes,Recovered,4,925000
+411,72,Male,Hypertension,Medication and Counseling,1000,29,No,Stable,4,29000
+412,60,Female,Appendicitis,Appendectomy,8000,31,Yes,Recovered,3,248000
+413,45,Male,Fractured Leg,Cast and Physical Therapy,3000,33,No,Recovered,4,99000
+414,75,Female,Heart Attack,Cardiac Catheterization,18000,35,Yes,Stable,2,630000
+415,28,Male,Allergic Reaction,Epinephrine Injection,100,28,No,Recovered,5,2800
+416,52,Female,Respiratory Infection,Antibiotics and Rest,800,29,No,Stable,4,23200
+418,35,Female,Childbirth,Delivery and Postnatal Care,12000,30,No,Recovered,4,360000
+419,50,Male,Kidney Stones,Lithotripsy,6000,31,No,Recovered,3,186000
+420,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,32,No,Stable,4,128000
+421,48,Female,Heart Disease,Angioplasty,15000,33,Yes,Recovered,4,495000
+422,65,Male,Diabetes,Insulin Therapy,2000,31,No,Stable,3,62000
+423,30,Female,Fractured Arm,X-Ray and Splint,500,29,No,Recovered,5,14500
+424,70,Male,Stroke,CT Scan and Medication,10000,36,Yes,Stable,2,360000
+425,55,Female,Cancer,Surgery and Chemotherapy,25000,38,No,Recovered,4,950000
+426,68,Male,Hypertension,Medication and Counseling,1000,30,No,Stable,4,30000
+427,45,Female,Appendicitis,Appendectomy,8000,32,No,Recovered,3,256000
+428,40,Male,Fractured Leg,Cast and Physical Therapy,3000,34,No,Recovered,4,102000
+429,78,Female,Heart Attack,Cardiac Catheterization,18000,36,Yes,Stable,2,648000
+430,25,Male,Allergic Reaction,Epinephrine Injection,100,29,No,Recovered,5,2900
+431,52,Female,Respiratory Infection,Antibiotics and Rest,800,30,No,Stable,4,24000
+432,58,Male,Prostate Cancer,Radiation Therapy,20000,37,No,Recovered,3,740000
+433,32,Female,Childbirth,Delivery and Postnatal Care,12000,31,No,Recovered,4,372000
+434,55,Male,Kidney Stones,Lithotripsy,6000,32,No,Recovered,3,192000
+435,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,33,No,Stable,4,132000
+436,55,Female,Heart Disease,Angioplasty,15000,34,Yes,Recovered,3,510000
+437,62,Male,Diabetes,Insulin Therapy,2000,32,No,Stable,4,64000
+438,35,Female,Fractured Arm,X-Ray and Splint,500,30,Yes,Recovered,5,15000
+439,78,Male,Stroke,CT Scan and Medication,10000,37,No,Stable,2,370000
+440,53,Female,Cancer,Surgery and Chemotherapy,25000,39,Yes,Recovered,4,975000
+441,72,Male,Hypertension,Medication and Counseling,1000,31,No,Stable,4,31000
+442,60,Female,Appendicitis,Appendectomy,8000,33,Yes,Recovered,3,264000
+443,45,Male,Fractured Leg,Cast and Physical Therapy,3000,35,No,Recovered,4,105000
+444,75,Female,Heart Attack,Cardiac Catheterization,18000,37,Yes,Stable,2,666000
+445,28,Male,Allergic Reaction,Epinephrine Injection,100,30,No,Recovered,5,3000
+446,52,Female,Respiratory Infection,Antibiotics and Rest,800,31,No,Stable,4,24800
+447,67,Male,Prostate Cancer,Radiation Therapy,20000,38,No,Recovered,3,760000
+448,35,Female,Childbirth,Delivery and Postnatal Care,12000,32,No,Recovered,4,384000
+449,50,Male,Kidney Stones,Lithotripsy,6000,33,No,Recovered,3,198000
+450,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,34,No,Stable,4,136000
+451,48,Female,Heart Disease,Angioplasty,15000,35,Yes,Recovered,4,525000
+452,65,Male,Diabetes,Insulin Therapy,2000,33,No,Stable,3,66000
+453,30,Female,Fractured Arm,X-Ray and Splint,500,31,No,Recovered,5,15500
+454,70,Male,Stroke,CT Scan and Medication,10000,38,Yes,Stable,2,380000
+455,55,Female,Cancer,Surgery and Chemotherapy,25000,40,No,Recovered,4,1000000
+456,68,Male,Hypertension,Medication and Counseling,1000,32,No,Stable,4,32000
+457,45,Female,Appendicitis,Appendectomy,8000,34,No,Recovered,3,272000
+458,40,Male,Fractured Leg,Cast and Physical Therapy,3000,36,No,Recovered,4,108000
+459,78,Female,Heart Attack,Cardiac Catheterization,18000,38,Yes,Stable,2,684000
+460,25,Male,Allergic Reaction,Epinephrine Injection,100,31,No,Recovered,5,3100
+461,52,Female,Respiratory Infection,Antibiotics and Rest,800,32,No,Stable,4,25600
+462,58,Male,Prostate Cancer,Radiation Therapy,20000,39,No,Recovered,3,780000
+463,32,Female,Childbirth,Delivery and Postnatal Care,12000,33,No,Recovered,4,396000
+464,55,Male,Kidney Stones,Lithotripsy,6000,34,No,Recovered,3,204000
+465,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,35,No,Stable,4,140000
+466,55,Female,Heart Disease,Angioplasty,15000,36,Yes,Recovered,3,540000
+467,62,Male,Diabetes,Insulin Therapy,2000,34,No,Stable,4,68000
+468,35,Female,Fractured Arm,X-Ray and Splint,500,32,Yes,Recovered,5,16000
+469,78,Male,Stroke,CT Scan and Medication,10000,39,No,Stable,2,390000
+470,53,Female,Cancer,Surgery and Chemotherapy,25000,41,Yes,Recovered,4,1025000
+471,72,Male,Hypertension,Medication and Counseling,1000,33,No,Stable,4,33000
+472,60,Female,Appendicitis,Appendectomy,8000,35,Yes,Recovered,3,280000
+473,45,Male,Fractured Leg,Cast and Physical Therapy,3000,37,No,Recovered,4,111000
+474,75,Female,Heart Attack,Cardiac Catheterization,18000,39,Yes,Stable,2,702000
+475,28,Male,Allergic Reaction,Epinephrine Injection,100,32,No,Recovered,5,3200
+476,52,Female,Respiratory Infection,Antibiotics and Rest,800,33,No,Stable,4,26400
+477,67,Male,Prostate Cancer,Radiation Therapy,20000,40,No,Recovered,3,800000
+479,50,Male,Kidney Stones,Lithotripsy,6000,35,No,Recovered,3,210000
+480,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,36,No,Stable,4,144000
+481,48,Female,Heart Disease,Angioplasty,15000,37,Yes,Recovered,4,555000
+482,65,Male,Diabetes,Insulin Therapy,2000,35,No,Stable,3,70000
+483,30,Female,Fractured Arm,X-Ray and Splint,500,33,No,Recovered,5,16500
+484,70,Male,Stroke,CT Scan and Medication,10000,40,Yes,Stable,2,400000
+485,55,Female,Cancer,Surgery and Chemotherapy,25000,42,No,Recovered,4,1050000
+486,68,Male,Hypertension,Medication and Counseling,1000,34,No,Stable,4,34000
+487,45,Female,Appendicitis,Appendectomy,8000,36,No,Recovered,3,288000
+488,40,Male,Fractured Leg,Cast and Physical Therapy,3000,38,No,Recovered,4,114000
+489,78,Female,Heart Attack,Cardiac Catheterization,18000,40,Yes,Stable,2,720000
+490,25,Male,Allergic Reaction,Epinephrine Injection,100,33,No,Recovered,5,3300
+491,52,Female,Respiratory Infection,Antibiotics and Rest,800,34,No,Stable,4,27200
+492,58,Male,Prostate Cancer,Radiation Therapy,20000,41,No,Recovered,3,820000
+493,32,Female,Childbirth,Delivery and Postnatal Care,12000,35,No,Recovered,4,420000
+494,55,Male,Kidney Stones,Lithotripsy,6000,36,No,Recovered,3,216000
+495,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,37,No,Stable,4,148000
+496,55,Female,Heart Disease,Angioplasty,15000,38,Yes,Recovered,3,570000
+497,62,Male,Diabetes,Insulin Therapy,2000,36,No,Stable,4,72000
+498,35,Female,Fractured Arm,X-Ray and Splint,500,34,Yes,Recovered,5,17000
+499,78,Male,Stroke,CT Scan and Medication,10000,41,No,Stable,2,410000
+500,53,Female,Cancer,Surgery and Chemotherapy,25000,43,Yes,Recovered,4,1075000
+501,72,Male,Hypertension,Medication and Counseling,1000,35,No,Stable,4,35000
+502,60,Female,Appendicitis,Appendectomy,8000,37,Yes,Recovered,3,296000
+503,45,Male,Fractured Leg,Cast and Physical Therapy,3000,39,No,Recovered,4,117000
+504,75,Female,Heart Attack,Cardiac Catheterization,18000,41,Yes,Stable,2,738000
+505,28,Male,Allergic Reaction,Epinephrine Injection,100,34,No,Recovered,5,3400
+506,52,Female,Respiratory Infection,Antibiotics and Rest,800,35,No,Stable,4,28000
+507,67,Male,Prostate Cancer,Radiation Therapy,20000,42,No,Recovered,3,840000
+508,35,Female,Childbirth,Delivery and Postnatal Care,12000,36,No,Recovered,4,432000
+509,50,Male,Kidney Stones,Lithotripsy,6000,37,No,Recovered,3,222000
+510,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,38,No,Stable,4,152000
+511,48,Female,Heart Disease,Angioplasty,15000,39,Yes,Recovered,4,585000
+512,65,Male,Diabetes,Insulin Therapy,2000,37,No,Stable,3,74000
+513,30,Female,Fractured Arm,X-Ray and Splint,500,35,No,Recovered,5,17500
+514,70,Male,Stroke,CT Scan and Medication,10000,42,Yes,Stable,2,420000
+515,55,Female,Cancer,Surgery and Chemotherapy,25000,44,No,Recovered,4,1100000
+516,68,Male,Hypertension,Medication and Counseling,1000,36,No,Stable,4,36000
+517,45,Female,Appendicitis,Appendectomy,8000,38,No,Recovered,3,304000
+518,40,Male,Fractured Leg,Cast and Physical Therapy,3000,40,No,Recovered,4,120000
+519,78,Female,Heart Attack,Cardiac Catheterization,18000,42,Yes,Stable,2,756000
+520,25,Male,Allergic Reaction,Epinephrine Injection,100,35,No,Recovered,5,3500
+521,52,Female,Respiratory Infection,Antibiotics and Rest,800,36,No,Stable,4,28800
+522,58,Male,Prostate Cancer,Radiation Therapy,20000,43,No,Recovered,3,860000
+523,32,Female,Childbirth,Delivery and Postnatal Care,12000,37,No,Recovered,4,444000
+524,55,Male,Kidney Stones,Lithotripsy,6000,38,No,Recovered,3,228000
+525,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,39,No,Stable,4,156000
+526,55,Female,Heart Disease,Angioplasty,15000,40,Yes,Recovered,3,600000
+527,62,Male,Diabetes,Insulin Therapy,2000,38,No,Stable,4,76000
+528,35,Female,Fractured Arm,X-Ray and Splint,500,36,Yes,Recovered,5,18000
+529,78,Male,Stroke,CT Scan and Medication,10000,43,No,Stable,2,430000
+530,53,Female,Cancer,Surgery and Chemotherapy,25000,45,Yes,Recovered,4,1125000
+531,72,Male,Hypertension,Medication and Counseling,1000,38,No,Stable,4,38000
+532,60,Female,Appendicitis,Appendectomy,8000,39,Yes,Recovered,3,312000
+533,45,Male,Fractured Leg,Cast and Physical Therapy,3000,41,No,Recovered,4,123000
+534,75,Female,Heart Attack,Cardiac Catheterization,18000,43,Yes,Stable,2,774000
+535,28,Male,Allergic Reaction,Epinephrine Injection,100,36,No,Recovered,5,3600
+536,52,Female,Respiratory Infection,Antibiotics and Rest,800,37,No,Stable,4,29600
+537,67,Male,Prostate Cancer,Radiation Therapy,20000,44,No,Recovered,3,880000
+538,35,Female,Childbirth,Delivery and Postnatal Care,12000,38,No,Recovered,4,456000
+540,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,40,No,Stable,4,160000
+541,48,Female,Heart Disease,Angioplasty,15000,41,Yes,Recovered,4,615000
+542,65,Male,Diabetes,Insulin Therapy,2000,39,No,Stable,3,78000
+543,30,Female,Fractured Arm,X-Ray and Splint,500,37,No,Recovered,5,18500
+544,70,Male,Stroke,CT Scan and Medication,10000,44,Yes,Stable,2,440000
+545,55,Female,Cancer,Surgery and Chemotherapy,25000,46,No,Recovered,4,1150000
+546,68,Male,Hypertension,Medication and Counseling,1000,40,No,Stable,4,40000
+547,45,Female,Appendicitis,Appendectomy,8000,42,No,Recovered,3,336000
+548,40,Male,Fractured Leg,Cast and Physical Therapy,3000,42,No,Recovered,4,126000
+549,78,Female,Heart Attack,Cardiac Catheterization,18000,44,Yes,Stable,2,792000
+550,25,Male,Allergic Reaction,Epinephrine Injection,100,37,No,Recovered,5,3700
+551,52,Female,Respiratory Infection,Antibiotics and Rest,800,38,No,Stable,4,30400
+552,58,Male,Prostate Cancer,Radiation Therapy,20000,45,No,Recovered,3,900000
+553,32,Female,Childbirth,Delivery and Postnatal Care,12000,39,No,Recovered,4,468000
+554,55,Male,Kidney Stones,Lithotripsy,6000,40,No,Recovered,3,240000
+555,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,41,No,Stable,4,164000
+556,55,Female,Heart Disease,Angioplasty,15000,42,Yes,Recovered,3,630000
+557,62,Male,Diabetes,Insulin Therapy,2000,40,No,Stable,4,80000
+558,35,Female,Fractured Arm,X-Ray and Splint,500,38,Yes,Recovered,5,19000
+559,78,Male,Stroke,CT Scan and Medication,10000,45,No,Stable,2,450000
+560,53,Female,Cancer,Surgery and Chemotherapy,25000,47,Yes,Recovered,4,1175000
+561,72,Male,Hypertension,Medication and Counseling,1000,41,No,Stable,4,41000
+562,60,Female,Appendicitis,Appendectomy,8000,43,Yes,Recovered,3,344000
+563,45,Male,Fractured Leg,Cast and Physical Therapy,3000,43,No,Recovered,4,129000
+564,75,Female,Heart Attack,Cardiac Catheterization,18000,45,Yes,Stable,2,810000
+565,28,Male,Allergic Reaction,Epinephrine Injection,100,38,No,Recovered,5,3800
+566,52,Female,Respiratory Infection,Antibiotics and Rest,800,39,No,Stable,4,31200
+567,67,Male,Prostate Cancer,Radiation Therapy,20000,46,No,Recovered,3,920000
+568,35,Female,Childbirth,Delivery and Postnatal Care,12000,40,No,Recovered,4,480000
+569,50,Male,Kidney Stones,Lithotripsy,6000,41,No,Recovered,3,246000
+570,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,42,No,Stable,4,168000
+571,48,Female,Heart Disease,Angioplasty,15000,43,Yes,Recovered,4,645000
+572,65,Male,Diabetes,Insulin Therapy,2000,41,No,Stable,3,82000
+573,30,Female,Fractured Arm,X-Ray and Splint,500,39,No,Recovered,5,19500
+574,70,Male,Stroke,CT Scan and Medication,10000,46,Yes,Stable,2,460000
+575,55,Female,Cancer,Surgery and Chemotherapy,25000,48,No,Recovered,4,1200000
+576,68,Male,Hypertension,Medication and Counseling,1000,42,No,Stable,4,42000
+577,45,Female,Appendicitis,Appendectomy,8000,44,No,Recovered,3,352000
+578,40,Male,Fractured Leg,Cast and Physical Therapy,3000,44,No,Recovered,4,132000
+579,78,Female,Heart Attack,Cardiac Catheterization,18000,46,Yes,Stable,2,828000
+580,25,Male,Allergic Reaction,Epinephrine Injection,100,39,No,Recovered,5,3900
+581,52,Female,Respiratory Infection,Antibiotics and Rest,800,40,No,Stable,4,32000
+582,58,Male,Prostate Cancer,Radiation Therapy,20000,47,No,Recovered,3,940000
+583,32,Female,Childbirth,Delivery and Postnatal Care,12000,41,No,Recovered,4,492000
+584,55,Male,Kidney Stones,Lithotripsy,6000,42,No,Recovered,3,252000
+585,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,43,No,Stable,4,172000
+586,55,Female,Heart Disease,Angioplasty,15000,44,Yes,Recovered,3,660000
+587,62,Male,Diabetes,Insulin Therapy,2000,42,No,Stable,4,84000
+588,35,Female,Fractured Arm,X-Ray and Splint,500,40,Yes,Recovered,5,20000
+589,78,Male,Stroke,CT Scan and Medication,10000,47,No,Stable,2,470000
+590,53,Female,Cancer,Surgery and Chemotherapy,25000,49,Yes,Recovered,4,1225000
+591,72,Male,Hypertension,Medication and Counseling,1000,43,No,Stable,4,43000
+592,60,Female,Appendicitis,Appendectomy,8000,45,Yes,Recovered,3,360000
+593,45,Male,Fractured Leg,Cast and Physical Therapy,3000,45,No,Recovered,4,135000
+594,75,Female,Heart Attack,Cardiac Catheterization,18000,47,Yes,Stable,2,846000
+595,28,Male,Allergic Reaction,Epinephrine Injection,100,40,No,Recovered,5,4000
+596,52,Female,Respiratory Infection,Antibiotics and Rest,800,41,No,Stable,4,32800
+597,67,Male,Prostate Cancer,Radiation Therapy,20000,48,No,Recovered,3,960000
+598,35,Female,Childbirth,Delivery and Postnatal Care,12000,42,No,Recovered,4,504000
+599,50,Male,Kidney Stones,Lithotripsy,6000,43,No,Recovered,3,258000
+601,48,Female,Heart Disease,Angioplasty,15000,45,Yes,Recovered,4,675000
+602,65,Male,Diabetes,Insulin Therapy,2000,43,No,Stable,3,86000
+603,30,Female,Fractured Arm,X-Ray and Splint,500,41,No,Recovered,5,20500
+604,70,Male,Stroke,CT Scan and Medication,10000,48,Yes,Stable,2,480000
+605,55,Female,Cancer,Surgery and Chemotherapy,25000,50,No,Recovered,4,1250000
+606,68,Male,Hypertension,Medication and Counseling,1000,44,No,Stable,4,44000
+607,45,Female,Appendicitis,Appendectomy,8000,46,No,Recovered,3,368000
+608,40,Male,Fractured Leg,Cast and Physical Therapy,3000,46,No,Recovered,4,138000
+609,78,Female,Heart Attack,Cardiac Catheterization,18000,48,Yes,Stable,2,864000
+610,25,Male,Allergic Reaction,Epinephrine Injection,100,41,No,Recovered,5,4100
+611,52,Female,Respiratory Infection,Antibiotics and Rest,800,42,No,Stable,4,33600
+612,58,Male,Prostate Cancer,Radiation Therapy,20000,49,No,Recovered,3,980000
+613,32,Female,Childbirth,Delivery and Postnatal Care,12000,43,No,Recovered,4,516000
+614,55,Male,Kidney Stones,Lithotripsy,6000,44,No,Recovered,3,264000
+615,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,45,No,Stable,4,180000
+616,55,Female,Heart Disease,Angioplasty,15000,46,Yes,Recovered,3,690000
+617,62,Male,Diabetes,Insulin Therapy,2000,44,No,Stable,4,88000
+618,35,Female,Fractured Arm,X-Ray and Splint,500,42,Yes,Recovered,5,21000
+619,78,Male,Stroke,CT Scan and Medication,10000,49,No,Stable,2,490000
+620,53,Female,Cancer,Surgery and Chemotherapy,25000,51,Yes,Recovered,4,1275000
+621,72,Male,Hypertension,Medication and Counseling,1000,45,No,Stable,4,45000
+622,60,Female,Appendicitis,Appendectomy,8000,47,Yes,Recovered,3,376000
+623,45,Male,Fractured Leg,Cast and Physical Therapy,3000,47,No,Recovered,4,141000
+624,75,Female,Heart Attack,Cardiac Catheterization,18000,49,Yes,Stable,2,882000
+625,28,Male,Allergic Reaction,Epinephrine Injection,100,42,No,Recovered,5,4200
+626,52,Female,Respiratory Infection,Antibiotics and Rest,800,43,No,Stable,4,34400
+627,67,Male,Prostate Cancer,Radiation Therapy,20000,50,No,Recovered,3,1000000
+628,35,Female,Childbirth,Delivery and Postnatal Care,12000,44,No,Recovered,4,528000
+629,50,Male,Kidney Stones,Lithotripsy,6000,45,No,Recovered,3,270000
+630,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,46,No,Stable,4,184000
+631,48,Female,Heart Disease,Angioplasty,15000,47,Yes,Recovered,4,705000
+632,65,Male,Diabetes,Insulin Therapy,2000,45,No,Stable,3,90000
+633,30,Female,Fractured Arm,X-Ray and Splint,500,43,No,Recovered,5,21500
+634,70,Male,Stroke,CT Scan and Medication,10000,50,Yes,Stable,2,500000
+635,55,Female,Cancer,Surgery and Chemotherapy,25000,52,No,Recovered,4,1300000
+636,68,Male,Hypertension,Medication and Counseling,1000,46,No,Stable,4,46000
+637,45,Female,Appendicitis,Appendectomy,8000,48,No,Recovered,3,384000
+638,40,Male,Fractured Leg,Cast and Physical Therapy,3000,48,No,Recovered,4,144000
+639,78,Female,Heart Attack,Cardiac Catheterization,18000,50,Yes,Stable,2,900000
+640,25,Male,Allergic Reaction,Epinephrine Injection,100,43,No,Recovered,5,4300
+641,52,Female,Respiratory Infection,Antibiotics and Rest,800,44,No,Stable,4,35200
+642,58,Male,Prostate Cancer,Radiation Therapy,20000,51,No,Recovered,3,1020000
+643,32,Female,Childbirth,Delivery and Postnatal Care,12000,45,No,Recovered,4,540000
+644,55,Male,Kidney Stones,Lithotripsy,6000,46,No,Recovered,3,276000
+645,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,47,No,Stable,4,188000
+646,55,Female,Heart Disease,Angioplasty,15000,48,Yes,Recovered,3,720000
+647,62,Male,Diabetes,Insulin Therapy,2000,46,No,Stable,4,92000
+648,35,Female,Fractured Arm,X-Ray and Splint,500,44,Yes,Recovered,5,22000
+649,78,Male,Stroke,CT Scan and Medication,10000,51,No,Stable,2,510000
+650,53,Female,Cancer,Surgery and Chemotherapy,25000,53,Yes,Recovered,4,1325000
+651,72,Male,Hypertension,Medication and Counseling,1000,47,No,Stable,4,47000
+652,60,Female,Appendicitis,Appendectomy,8000,49,Yes,Recovered,3,392000
+653,45,Male,Fractured Leg,Cast and Physical Therapy,3000,49,No,Recovered,4,147000
+654,75,Female,Heart Attack,Cardiac Catheterization,18000,51,Yes,Stable,2,918000
+655,28,Male,Allergic Reaction,Epinephrine Injection,100,44,No,Recovered,5,4400
+656,52,Female,Respiratory Infection,Antibiotics and Rest,800,45,No,Stable,4,36000
+657,67,Male,Prostate Cancer,Radiation Therapy,20000,52,No,Recovered,3,1040000
+658,35,Female,Childbirth,Delivery and Postnatal Care,12000,46,No,Recovered,4,552000
+659,50,Male,Kidney Stones,Lithotripsy,6000,47,No,Recovered,3,282000
+660,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,48,No,Stable,4,192000
+662,65,Male,Diabetes,Insulin Therapy,2000,47,No,Stable,3,94000
+663,30,Female,Fractured Arm,X-Ray and Splint,500,45,No,Recovered,5,22500
+664,70,Male,Stroke,CT Scan and Medication,10000,52,Yes,Stable,2,520000
+665,55,Female,Cancer,Surgery and Chemotherapy,25000,54,No,Recovered,4,1350000
+666,68,Male,Hypertension,Medication and Counseling,1000,48,No,Stable,4,48000
+667,45,Female,Appendicitis,Appendectomy,8000,50,No,Recovered,3,400000
+668,40,Male,Fractured Leg,Cast and Physical Therapy,3000,50,No,Recovered,4,150000
+669,78,Female,Heart Attack,Cardiac Catheterization,18000,52,Yes,Stable,2,936000
+670,25,Male,Allergic Reaction,Epinephrine Injection,100,45,No,Recovered,5,4500
+671,52,Female,Respiratory Infection,Antibiotics and Rest,800,46,No,Stable,4,36800
+672,58,Male,Prostate Cancer,Radiation Therapy,20000,53,No,Recovered,3,1060000
+673,32,Female,Childbirth,Delivery and Postnatal Care,12000,47,No,Recovered,4,564000
+674,55,Male,Kidney Stones,Lithotripsy,6000,48,No,Recovered,3,288000
+675,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,49,No,Stable,4,196000
+676,55,Female,Heart Disease,Angioplasty,15000,50,Yes,Recovered,3,750000
+677,62,Male,Diabetes,Insulin Therapy,2000,48,No,Stable,4,96000
+678,35,Female,Fractured Arm,X-Ray and Splint,500,46,Yes,Recovered,5,23000
+679,78,Male,Stroke,CT Scan and Medication,10000,53,No,Stable,2,530000
+680,53,Female,Cancer,Surgery and Chemotherapy,25000,55,Yes,Recovered,4,1375000
+681,72,Male,Hypertension,Medication and Counseling,1000,49,No,Stable,4,49000
+682,60,Female,Appendicitis,Appendectomy,8000,51,Yes,Recovered,3,408000
+683,45,Male,Fractured Leg,Cast and Physical Therapy,3000,51,No,Recovered,4,153000
+684,75,Female,Heart Attack,Cardiac Catheterization,18000,53,Yes,Stable,2,954000
+685,28,Male,Allergic Reaction,Epinephrine Injection,100,46,No,Recovered,5,4600
+686,52,Female,Respiratory Infection,Antibiotics and Rest,800,47,No,Stable,4,37600
+687,67,Male,Prostate Cancer,Radiation Therapy,20000,54,No,Recovered,3,1080000
+688,35,Female,Childbirth,Delivery and Postnatal Care,12000,48,No,Recovered,4,576000
+689,50,Male,Kidney Stones,Lithotripsy,6000,49,No,Recovered,3,294000
+690,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,50,No,Stable,4,200000
+691,48,Female,Heart Disease,Angioplasty,15000,51,Yes,Recovered,4,765000
+692,65,Male,Diabetes,Insulin Therapy,2000,49,No,Stable,3,98000
+693,30,Female,Fractured Arm,X-Ray and Splint,500,47,No,Recovered,5,23500
+694,70,Male,Stroke,CT Scan and Medication,10000,54,Yes,Stable,2,540000
+695,55,Female,Cancer,Surgery and Chemotherapy,25000,56,No,Recovered,4,1400000
+696,68,Male,Hypertension,Medication and Counseling,1000,50,No,Stable,4,50000
+697,45,Female,Appendicitis,Appendectomy,8000,52,No,Recovered,3,416000
+698,40,Male,Fractured Leg,Cast and Physical Therapy,3000,52,No,Recovered,4,156000
+699,78,Female,Heart Attack,Cardiac Catheterization,18000,54,Yes,Stable,2,972000
+700,25,Male,Allergic Reaction,Epinephrine Injection,100,47,No,Recovered,5,4700
+701,52,Female,Respiratory Infection,Antibiotics and Rest,800,48,No,Stable,4,38400
+702,58,Male,Prostate Cancer,Radiation Therapy,20000,55,No,Recovered,3,1100000
+703,32,Female,Childbirth,Delivery and Postnatal Care,12000,49,No,Recovered,4,588000
+704,55,Male,Kidney Stones,Lithotripsy,6000,50,No,Recovered,3,300000
+705,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,51,No,Stable,4,204000
+706,55,Female,Heart Disease,Angioplasty,15000,52,Yes,Recovered,3,780000
+707,62,Male,Diabetes,Insulin Therapy,2000,50,No,Stable,4,100000
+708,35,Female,Fractured Arm,X-Ray and Splint,500,48,Yes,Recovered,5,24000
+709,78,Male,Stroke,CT Scan and Medication,10000,55,No,Stable,2,550000
+710,53,Female,Cancer,Surgery and Chemotherapy,25000,57,Yes,Recovered,4,1425000
+711,72,Male,Hypertension,Medication and Counseling,1000,51,No,Stable,4,51000
+712,60,Female,Appendicitis,Appendectomy,8000,53,Yes,Recovered,3,424000
+713,45,Male,Fractured Leg,Cast and Physical Therapy,3000,53,No,Recovered,4,159000
+714,75,Female,Heart Attack,Cardiac Catheterization,18000,55,Yes,Stable,2,990000
+715,28,Male,Allergic Reaction,Epinephrine Injection,100,48,No,Recovered,5,4800
+716,52,Female,Respiratory Infection,Antibiotics and Rest,800,49,No,Stable,4,39200
+717,67,Male,Prostate Cancer,Radiation Therapy,20000,56,No,Recovered,3,1120000
+718,35,Female,Childbirth,Delivery and Postnatal Care,12000,50,No,Recovered,4,600000
+719,50,Male,Kidney Stones,Lithotripsy,6000,51,No,Recovered,3,306000
+720,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,52,No,Stable,4,208000
+721,48,Female,Heart Disease,Angioplasty,15000,53,Yes,Recovered,4,795000
+723,30,Female,Fractured Arm,X-Ray and Splint,500,49,No,Recovered,5,24500
+724,70,Male,Stroke,CT Scan and Medication,10000,56,Yes,Stable,2,560000
+725,55,Female,Cancer,Surgery and Chemotherapy,25000,58,No,Recovered,4,1450000
+726,68,Male,Hypertension,Medication and Counseling,1000,52,No,Stable,4,52000
+727,45,Female,Appendicitis,Appendectomy,8000,54,No,Recovered,3,432000
+728,40,Male,Fractured Leg,Cast and Physical Therapy,3000,54,No,Recovered,4,162000
+729,78,Female,Heart Attack,Cardiac Catheterization,18000,56,Yes,Stable,2,1008000
+730,25,Male,Allergic Reaction,Epinephrine Injection,100,49,No,Recovered,5,4900
+731,52,Female,Respiratory Infection,Antibiotics and Rest,800,50,No,Stable,4,40000
+732,58,Male,Prostate Cancer,Radiation Therapy,20000,57,No,Recovered,3,1140000
+733,32,Female,Childbirth,Delivery and Postnatal Care,12000,51,No,Recovered,4,612000
+734,55,Male,Kidney Stones,Lithotripsy,6000,52,No,Recovered,3,312000
+735,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,53,No,Stable,4,212000
+736,55,Female,Heart Disease,Angioplasty,15000,54,Yes,Recovered,3,810000
+737,62,Male,Diabetes,Insulin Therapy,2000,52,No,Stable,4,104000
+738,35,Female,Fractured Arm,X-Ray and Splint,500,50,Yes,Recovered,5,25000
+739,78,Male,Stroke,CT Scan and Medication,10000,57,No,Stable,2,570000
+740,53,Female,Cancer,Surgery and Chemotherapy,25000,59,Yes,Recovered,4,1475000
+741,72,Male,Hypertension,Medication and Counseling,1000,53,No,Stable,4,53000
+742,60,Female,Appendicitis,Appendectomy,8000,55,Yes,Recovered,3,440000
+743,45,Male,Fractured Leg,Cast and Physical Therapy,3000,55,No,Recovered,4,165000
+744,75,Female,Heart Attack,Cardiac Catheterization,18000,57,Yes,Stable,2,1026000
+745,28,Male,Allergic Reaction,Epinephrine Injection,100,50,No,Recovered,5,5000
+746,52,Female,Respiratory Infection,Antibiotics and Rest,800,51,No,Stable,4,40800
+747,67,Male,Prostate Cancer,Radiation Therapy,20000,58,No,Recovered,3,1160000
+748,35,Female,Childbirth,Delivery and Postnatal Care,12000,52,No,Recovered,4,624000
+749,50,Male,Kidney Stones,Lithotripsy,6000,53,No,Recovered,3,318000
+750,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,54,No,Stable,4,216000
+751,48,Female,Heart Disease,Angioplasty,15000,55,Yes,Recovered,4,825000
+752,65,Male,Diabetes,Insulin Therapy,2000,53,No,Stable,3,106000
+753,30,Female,Fractured Arm,X-Ray and Splint,500,51,No,Recovered,5,25500
+754,70,Male,Stroke,CT Scan and Medication,10000,58,Yes,Stable,2,580000
+755,55,Female,Cancer,Surgery and Chemotherapy,25000,60,No,Recovered,4,1500000
+756,68,Male,Hypertension,Medication and Counseling,1000,54,No,Stable,4,54000
+757,45,Female,Appendicitis,Appendectomy,8000,56,No,Recovered,3,448000
+758,40,Male,Fractured Leg,Cast and Physical Therapy,3000,56,No,Recovered,4,168000
+759,78,Female,Heart Attack,Cardiac Catheterization,18000,58,Yes,Stable,2,1044000
+760,25,Male,Allergic Reaction,Epinephrine Injection,100,51,No,Recovered,5,5100
+761,52,Female,Respiratory Infection,Antibiotics and Rest,800,52,No,Stable,4,41600
+762,58,Male,Prostate Cancer,Radiation Therapy,20000,59,No,Recovered,3,1180000
+763,32,Female,Childbirth,Delivery and Postnatal Care,12000,53,No,Recovered,4,636000
+764,55,Male,Kidney Stones,Lithotripsy,6000,54,No,Recovered,3,324000
+765,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,55,No,Stable,4,220000
+766,55,Female,Heart Disease,Angioplasty,15000,56,Yes,Recovered,3,840000
+767,62,Male,Diabetes,Insulin Therapy,2000,54,No,Stable,4,108000
+768,35,Female,Fractured Arm,X-Ray and Splint,500,52,Yes,Recovered,5,26000
+769,78,Male,Stroke,CT Scan and Medication,10000,59,No,Stable,2,590000
+770,53,Female,Cancer,Surgery and Chemotherapy,25000,61,Yes,Recovered,4,1525000
+771,72,Male,Hypertension,Medication and Counseling,1000,55,No,Stable,4,55000
+772,60,Female,Appendicitis,Appendectomy,8000,57,Yes,Recovered,3,456000
+773,45,Male,Fractured Leg,Cast and Physical Therapy,3000,57,No,Recovered,4,171000
+774,75,Female,Heart Attack,Cardiac Catheterization,18000,59,Yes,Stable,2,1062000
+775,28,Male,Allergic Reaction,Epinephrine Injection,100,52,No,Recovered,5,5200
+776,52,Female,Respiratory Infection,Antibiotics and Rest,800,53,No,Stable,4,42400
+777,67,Male,Prostate Cancer,Radiation Therapy,20000,60,No,Recovered,3,1200000
+778,35,Female,Childbirth,Delivery and Postnatal Care,12000,54,No,Recovered,4,648000
+779,50,Male,Kidney Stones,Lithotripsy,6000,55,No,Recovered,3,330000
+780,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,56,No,Stable,4,224000
+781,48,Female,Heart Disease,Angioplasty,15000,57,Yes,Recovered,4,855000
+782,65,Male,Diabetes,Insulin Therapy,2000,55,No,Stable,3,110000
+783,30,Female,Fractured Arm,X-Ray and Splint,500,53,No,Recovered,5,26500
+785,55,Female,Cancer,Surgery and Chemotherapy,25000,62,No,Recovered,4,1550000
+786,68,Male,Hypertension,Medication and Counseling,1000,56,No,Stable,4,56000
+787,45,Female,Appendicitis,Appendectomy,8000,58,No,Recovered,3,464000
+788,40,Male,Fractured Leg,Cast and Physical Therapy,3000,58,No,Recovered,4,174000
+789,78,Female,Heart Attack,Cardiac Catheterization,18000,60,Yes,Stable,2,1080000
+790,25,Male,Allergic Reaction,Epinephrine Injection,100,53,No,Recovered,5,5300
+791,52,Female,Respiratory Infection,Antibiotics and Rest,800,54,No,Stable,4,43200
+792,58,Male,Prostate Cancer,Radiation Therapy,20000,61,No,Recovered,3,1220000
+793,32,Female,Childbirth,Delivery and Postnatal Care,12000,55,No,Recovered,4,660000
+794,55,Male,Kidney Stones,Lithotripsy,6000,56,No,Recovered,3,336000
+795,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,57,No,Stable,4,228000
+796,55,Female,Heart Disease,Angioplasty,15000,58,Yes,Recovered,3,870000
+797,62,Male,Diabetes,Insulin Therapy,2000,56,No,Stable,4,112000
+798,35,Female,Fractured Arm,X-Ray and Splint,500,54,Yes,Recovered,5,27000
+799,78,Male,Stroke,CT Scan and Medication,10000,61,No,Stable,2,610000
+800,53,Female,Cancer,Surgery and Chemotherapy,25000,63,Yes,Recovered,4,1575000
+801,72,Male,Hypertension,Medication and Counseling,1000,57,No,Stable,4,57000
+802,60,Female,Appendicitis,Appendectomy,8000,59,Yes,Recovered,3,472000
+803,45,Male,Fractured Leg,Cast and Physical Therapy,3000,59,No,Recovered,4,177000
+804,75,Female,Heart Attack,Cardiac Catheterization,18000,61,Yes,Stable,2,1098000
+805,28,Male,Allergic Reaction,Epinephrine Injection,100,54,No,Recovered,5,5400
+806,52,Female,Respiratory Infection,Antibiotics and Rest,800,55,No,Stable,4,44000
+807,67,Male,Prostate Cancer,Radiation Therapy,20000,62,No,Recovered,3,1240000
+808,35,Female,Childbirth,Delivery and Postnatal Care,12000,56,No,Recovered,4,672000
+809,50,Male,Kidney Stones,Lithotripsy,6000,57,No,Recovered,3,342000
+810,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,58,No,Stable,4,232000
+811,48,Female,Heart Disease,Angioplasty,15000,59,Yes,Recovered,4,885000
+812,65,Male,Diabetes,Insulin Therapy,2000,57,No,Stable,3,114000
+813,30,Female,Fractured Arm,X-Ray and Splint,500,55,No,Recovered,5,27500
+814,70,Male,Stroke,CT Scan and Medication,10000,62,Yes,Stable,2,620000
+815,55,Female,Cancer,Surgery and Chemotherapy,25000,64,No,Recovered,4,1600000
+816,68,Male,Hypertension,Medication and Counseling,1000,58,No,Stable,4,58000
+817,45,Female,Appendicitis,Appendectomy,8000,60,No,Recovered,3,480000
+818,40,Male,Fractured Leg,Cast and Physical Therapy,3000,60,No,Recovered,4,180000
+819,78,Female,Heart Attack,Cardiac Catheterization,18000,62,Yes,Stable,2,1116000
+820,25,Male,Allergic Reaction,Epinephrine Injection,100,55,No,Recovered,5,5500
+821,52,Female,Respiratory Infection,Antibiotics and Rest,800,56,No,Stable,4,44800
+822,58,Male,Prostate Cancer,Radiation Therapy,20000,63,No,Recovered,3,1260000
+823,32,Female,Childbirth,Delivery and Postnatal Care,12000,57,No,Recovered,4,684000
+824,55,Male,Kidney Stones,Lithotripsy,6000,58,No,Recovered,3,348000
+825,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,59,No,Stable,4,236000
+826,55,Female,Heart Disease,Angioplasty,15000,60,Yes,Recovered,3,900000
+827,62,Male,Diabetes,Insulin Therapy,2000,58,No,Stable,4,116000
+828,35,Female,Fractured Arm,X-Ray and Splint,500,56,Yes,Recovered,5,28000
+829,78,Male,Stroke,CT Scan and Medication,10000,63,No,Stable,2,630000
+830,53,Female,Cancer,Surgery and Chemotherapy,25000,65,Yes,Recovered,4,1625000
+831,72,Male,Hypertension,Medication and Counseling,1000,59,No,Stable,4,59000
+832,60,Female,Appendicitis,Appendectomy,8000,61,Yes,Recovered,3,488000
+833,45,Male,Fractured Leg,Cast and Physical Therapy,3000,61,No,Recovered,4,183000
+834,75,Female,Heart Attack,Cardiac Catheterization,18000,63,Yes,Stable,2,1134000
+835,28,Male,Allergic Reaction,Epinephrine Injection,100,56,No,Recovered,5,5600
+836,52,Female,Respiratory Infection,Antibiotics and Rest,800,57,No,Stable,4,45600
+837,67,Male,Prostate Cancer,Radiation Therapy,20000,64,No,Recovered,3,1280000
+838,35,Female,Childbirth,Delivery and Postnatal Care,12000,58,No,Recovered,4,696000
+839,50,Male,Kidney Stones,Lithotripsy,6000,59,No,Recovered,3,354000
+840,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,60,No,Stable,4,240000
+841,48,Female,Heart Disease,Angioplasty,15000,61,Yes,Recovered,4,915000
+842,65,Male,Diabetes,Insulin Therapy,2000,59,No,Stable,3,118000
+843,30,Female,Fractured Arm,X-Ray and Splint,500,57,No,Recovered,5,28500
+844,70,Male,Stroke,CT Scan and Medication,10000,64,Yes,Stable,2,640000
+846,68,Male,Hypertension,Medication and Counseling,1000,60,No,Stable,4,60000
+847,45,Female,Appendicitis,Appendectomy,8000,62,No,Recovered,3,496000
+848,40,Male,Fractured Leg,Cast and Physical Therapy,3000,62,No,Recovered,4,186000
+849,78,Female,Heart Attack,Cardiac Catheterization,18000,64,Yes,Stable,2,1152000
+850,25,Male,Allergic Reaction,Epinephrine Injection,100,57,No,Recovered,5,5700
+851,52,Female,Respiratory Infection,Antibiotics and Rest,800,58,No,Stable,4,46400
+852,58,Male,Prostate Cancer,Radiation Therapy,20000,65,No,Recovered,3,1300000
+853,32,Female,Childbirth,Delivery and Postnatal Care,12000,59,No,Recovered,4,708000
+854,55,Male,Kidney Stones,Lithotripsy,6000,60,No,Recovered,3,360000
+855,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,61,No,Stable,4,244000
+856,55,Female,Heart Disease,Angioplasty,15000,62,Yes,Recovered,3,930000
+857,62,Male,Diabetes,Insulin Therapy,2000,60,No,Stable,4,120000
+858,35,Female,Fractured Arm,X-Ray and Splint,500,58,Yes,Recovered,5,29000
+859,78,Male,Stroke,CT Scan and Medication,10000,65,No,Stable,2,650000
+860,53,Female,Cancer,Surgery and Chemotherapy,25000,67,Yes,Recovered,4,1675000
+861,72,Male,Hypertension,Medication and Counseling,1000,61,No,Stable,4,61000
+862,60,Female,Appendicitis,Appendectomy,8000,63,Yes,Recovered,3,504000
+863,45,Male,Fractured Leg,Cast and Physical Therapy,3000,63,No,Recovered,4,189000
+864,75,Female,Heart Attack,Cardiac Catheterization,18000,65,Yes,Stable,2,1170000
+865,28,Male,Allergic Reaction,Epinephrine Injection,100,58,No,Recovered,5,5800
+866,52,Female,Respiratory Infection,Antibiotics and Rest,800,59,No,Stable,4,47200
+867,67,Male,Prostate Cancer,Radiation Therapy,20000,66,No,Recovered,3,1320000
+868,35,Female,Childbirth,Delivery and Postnatal Care,12000,60,No,Recovered,4,720000
+869,50,Male,Kidney Stones,Lithotripsy,6000,61,No,Recovered,3,366000
+870,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,62,No,Stable,4,248000
+871,48,Female,Heart Disease,Angioplasty,15000,63,Yes,Recovered,4,945000
+872,65,Male,Diabetes,Insulin Therapy,2000,61,No,Stable,3,122000
+873,30,Female,Fractured Arm,X-Ray and Splint,500,59,No,Recovered,5,29500
+874,70,Male,Stroke,CT Scan and Medication,10000,66,Yes,Stable,2,660000
+875,55,Female,Cancer,Surgery and Chemotherapy,25000,68,No,Recovered,4,1700000
+876,68,Male,Hypertension,Medication and Counseling,1000,62,No,Stable,4,62000
+877,45,Female,Appendicitis,Appendectomy,8000,64,No,Recovered,3,512000
+878,40,Male,Fractured Leg,Cast and Physical Therapy,3000,64,No,Recovered,4,192000
+879,78,Female,Heart Attack,Cardiac Catheterization,18000,66,Yes,Stable,2,1188000
+880,25,Male,Allergic Reaction,Epinephrine Injection,100,59,No,Recovered,5,5900
+881,52,Female,Respiratory Infection,Antibiotics and Rest,800,60,No,Stable,4,48000
+882,58,Male,Prostate Cancer,Radiation Therapy,20000,67,No,Recovered,3,1340000
+883,32,Female,Childbirth,Delivery and Postnatal Care,12000,61,No,Recovered,4,732000
+884,55,Male,Kidney Stones,Lithotripsy,6000,62,No,Recovered,3,372000
+885,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,63,No,Stable,4,252000
+886,55,Female,Heart Disease,Angioplasty,15000,64,Yes,Recovered,3,960000
+887,62,Male,Diabetes,Insulin Therapy,2000,62,No,Stable,4,124000
+888,35,Female,Fractured Arm,X-Ray and Splint,500,60,Yes,Recovered,5,30000
+889,78,Male,Stroke,CT Scan and Medication,10000,67,No,Stable,2,670000
+890,53,Female,Cancer,Surgery and Chemotherapy,25000,69,Yes,Recovered,4,1725000
+891,72,Male,Hypertension,Medication and Counseling,1000,63,No,Stable,4,63000
+892,60,Female,Appendicitis,Appendectomy,8000,65,Yes,Recovered,3,520000
+893,45,Male,Fractured Leg,Cast and Physical Therapy,3000,65,No,Recovered,4,195000
+894,75,Female,Heart Attack,Cardiac Catheterization,18000,67,Yes,Stable,2,1206000
+895,28,Male,Allergic Reaction,Epinephrine Injection,100,60,No,Recovered,5,6000
+896,52,Female,Respiratory Infection,Antibiotics and Rest,800,61,No,Stable,4,48800
+897,67,Male,Prostate Cancer,Radiation Therapy,20000,68,No,Recovered,3,1360000
+898,35,Female,Childbirth,Delivery and Postnatal Care,12000,62,No,Recovered,4,744000
+899,50,Male,Kidney Stones,Lithotripsy,6000,63,No,Recovered,3,378000
+900,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,64,No,Stable,4,256000
+901,48,Female,Heart Disease,Angioplasty,15000,65,Yes,Recovered,4,975000
+902,65,Male,Diabetes,Insulin Therapy,2000,63,No,Stable,3,126000
+903,30,Female,Fractured Arm,X-Ray and Splint,500,61,No,Recovered,5,30500
+904,70,Male,Stroke,CT Scan and Medication,10000,68,Yes,Stable,2,680000
+905,55,Female,Cancer,Surgery and Chemotherapy,25000,70,No,Recovered,4,1750000
+907,45,Female,Appendicitis,Appendectomy,8000,66,No,Recovered,3,528000
+908,40,Male,Fractured Leg,Cast and Physical Therapy,3000,66,No,Recovered,4,198000
+909,78,Female,Heart Attack,Cardiac Catheterization,18000,68,Yes,Stable,2,1224000
+910,25,Male,Allergic Reaction,Epinephrine Injection,100,61,No,Recovered,5,6100
+911,52,Female,Respiratory Infection,Antibiotics and Rest,800,62,No,Stable,4,49600
+912,58,Male,Prostate Cancer,Radiation Therapy,20000,69,No,Recovered,3,1380000
+913,32,Female,Childbirth,Delivery and Postnatal Care,12000,63,No,Recovered,4,756000
+914,55,Male,Kidney Stones,Lithotripsy,6000,64,No,Recovered,3,384000
+915,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,65,No,Stable,4,260000
+916,55,Female,Heart Disease,Angioplasty,15000,66,Yes,Recovered,3,990000
+917,62,Male,Diabetes,Insulin Therapy,2000,64,No,Stable,4,128000
+918,35,Female,Fractured Arm,X-Ray and Splint,500,62,Yes,Recovered,5,31000
+919,78,Male,Stroke,CT Scan and Medication,10000,69,No,Stable,2,690000
+920,53,Female,Cancer,Surgery and Chemotherapy,25000,71,Yes,Recovered,4,1775000
+921,72,Male,Hypertension,Medication and Counseling,1000,65,No,Stable,4,65000
+922,60,Female,Appendicitis,Appendectomy,8000,67,Yes,Recovered,3,536000
+923,45,Male,Fractured Leg,Cast and Physical Therapy,3000,67,No,Recovered,4,201000
+924,75,Female,Heart Attack,Cardiac Catheterization,18000,69,Yes,Stable,2,1242000
+925,28,Male,Allergic Reaction,Epinephrine Injection,100,62,No,Recovered,5,6200
+926,52,Female,Respiratory Infection,Antibiotics and Rest,800,63,No,Stable,4,50400
+927,67,Male,Prostate Cancer,Radiation Therapy,20000,70,No,Recovered,3,1400000
+928,35,Female,Childbirth,Delivery and Postnatal Care,12000,64,No,Recovered,4,768000
+929,50,Male,Kidney Stones,Lithotripsy,6000,65,No,Recovered,3,390000
+930,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,66,No,Stable,4,264000
+931,48,Female,Heart Disease,Angioplasty,15000,67,Yes,Recovered,4,1005000
+932,65,Male,Diabetes,Insulin Therapy,2000,65,No,Stable,3,130000
+933,30,Female,Fractured Arm,X-Ray and Splint,500,63,No,Recovered,5,31500
+934,70,Male,Stroke,CT Scan and Medication,10000,70,Yes,Stable,2,700000
+935,55,Female,Cancer,Surgery and Chemotherapy,25000,72,No,Recovered,4,1800000
+936,68,Male,Hypertension,Medication and Counseling,1000,66,No,Stable,4,66000
+937,45,Female,Appendicitis,Appendectomy,8000,68,No,Recovered,3,544000
+938,40,Male,Fractured Leg,Cast and Physical Therapy,3000,68,No,Recovered,4,204000
+939,78,Female,Heart Attack,Cardiac Catheterization,18000,70,Yes,Stable,2,1260000
+940,25,Male,Allergic Reaction,Epinephrine Injection,100,63,No,Recovered,5,6300
+941,52,Female,Respiratory Infection,Antibiotics and Rest,800,64,No,Stable,4,51200
+942,58,Male,Prostate Cancer,Radiation Therapy,20000,71,No,Recovered,3,1420000
+943,32,Female,Childbirth,Delivery and Postnatal Care,12000,65,No,Recovered,4,780000
+944,55,Male,Kidney Stones,Lithotripsy,6000,66,No,Recovered,3,396000
+945,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,67,No,Stable,4,268000
+946,55,Female,Heart Disease,Angioplasty,15000,68,Yes,Recovered,3,1020000
+947,62,Male,Diabetes,Insulin Therapy,2000,66,No,Stable,4,132000
+948,35,Female,Fractured Arm,X-Ray and Splint,500,64,Yes,Recovered,5,32000
+949,78,Male,Stroke,CT Scan and Medication,10000,71,No,Stable,2,710000
+950,53,Female,Cancer,Surgery and Chemotherapy,25000,73,Yes,Recovered,4,1825000
+951,72,Male,Hypertension,Medication and Counseling,1000,67,No,Stable,4,67000
+952,60,Female,Appendicitis,Appendectomy,8000,69,Yes,Recovered,3,552000
+953,45,Male,Fractured Leg,Cast and Physical Therapy,3000,69,No,Recovered,4,207000
+954,75,Female,Heart Attack,Cardiac Catheterization,18000,71,Yes,Stable,2,1278000
+955,28,Male,Allergic Reaction,Epinephrine Injection,100,64,No,Recovered,5,6400
+956,52,Female,Respiratory Infection,Antibiotics and Rest,800,65,No,Stable,4,52000
+957,67,Male,Prostate Cancer,Radiation Therapy,20000,72,No,Recovered,3,1440000
+958,35,Female,Childbirth,Delivery and Postnatal Care,12000,66,No,Recovered,4,792000
+959,50,Male,Kidney Stones,Lithotripsy,6000,67,No,Recovered,3,402000
+960,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,68,No,Stable,4,272000
+961,48,Female,Heart Disease,Angioplasty,15000,69,Yes,Recovered,4,1035000
+962,65,Male,Diabetes,Insulin Therapy,2000,67,No,Stable,3,134000
+963,30,Female,Fractured Arm,X-Ray and Splint,500,65,No,Recovered,5,32500
+964,70,Male,Stroke,CT Scan and Medication,10000,72,Yes,Stable,2,720000
+965,55,Female,Cancer,Surgery and Chemotherapy,25000,74,No,Recovered,4,1850000
+966,68,Male,Hypertension,Medication and Counseling,1000,68,No,Stable,4,68000
+968,40,Male,Fractured Leg,Cast and Physical Therapy,3000,70,No,Recovered,4,210000
+969,78,Female,Heart Attack,Cardiac Catheterization,18000,72,Yes,Stable,2,1296000
+970,25,Male,Allergic Reaction,Epinephrine Injection,100,65,No,Recovered,5,6500
+971,52,Female,Respiratory Infection,Antibiotics and Rest,800,66,No,Stable,4,52800
+972,58,Male,Prostate Cancer,Radiation Therapy,20000,73,No,Recovered,3,1460000
+973,32,Female,Childbirth,Delivery and Postnatal Care,12000,67,No,Recovered,4,804000
+974,55,Male,Kidney Stones,Lithotripsy,6000,68,No,Recovered,3,408000
+975,65,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,69,No,Stable,4,276000
+976,55,Female,Heart Disease,Angioplasty,15000,70,Yes,Recovered,3,1050000
+977,62,Male,Diabetes,Insulin Therapy,2000,68,No,Stable,4,136000
+978,35,Female,Fractured Arm,X-Ray and Splint,500,66,Yes,Recovered,5,33000
+979,78,Male,Stroke,CT Scan and Medication,10000,73,No,Stable,2,730000
+980,53,Female,Cancer,Surgery and Chemotherapy,25000,75,Yes,Recovered,4,1875000
+981,72,Male,Hypertension,Medication and Counseling,1000,69,No,Stable,4,69000
+982,60,Female,Appendicitis,Appendectomy,8000,71,Yes,Recovered,3,568000
+983,45,Male,Fractured Leg,Cast and Physical Therapy,3000,71,No,Recovered,4,213000
+984,75,Female,Heart Attack,Cardiac Catheterization,18000,73,Yes,Stable,2,1314000
+985,28,Male,Allergic Reaction,Epinephrine Injection,100,67,No,Recovered,5,6700
+986,52,Female,Respiratory Infection,Antibiotics and Rest,800,68,No,Stable,4,54400
+987,67,Male,Prostate Cancer,Radiation Therapy,20000,74,No,Recovered,3,1480000
+988,35,Female,Childbirth,Delivery and Postnatal Care,12000,68,No,Recovered,4,816000
+989,50,Male,Kidney Stones,Lithotripsy,6000,69,No,Recovered,3,414000
+990,60,Female,Osteoarthritis,Physical Therapy and Pain Management,4000,70,No,Stable,4,280000
+991,48,Female,Heart Disease,Angioplasty,15000,71,Yes,Recovered,4,1065000
+992,65,Male,Diabetes,Insulin Therapy,2000,69,No,Stable,3,138000
+993,30,Female,Fractured Arm,X-Ray and Splint,500,67,No,Recovered,5,33500
+994,70,Male,Stroke,CT Scan and Medication,10000,74,Yes,Stable,2,740000
+995,55,Female,Cancer,Surgery and Chemotherapy,25000,76,No,Recovered,4,1900000
+996,68,Male,Hypertension,Medication and Counseling,1000,70,No,Stable,4,70000
+997,45,Female,Appendicitis,Appendectomy,8000,72,No,Recovered,3,576000
+998,40,Male,Fractured Leg,Cast and Physical Therapy,3000,72,No,Recovered,4,216000
+999,78,Female,Heart Attack,Cardiac Catheterization,18000,74,Yes,Stable,2,1332000
+1000,25,Male,Allergic Reaction,Epinephrine Injection,100,68,No,Recovered,5,6800
